@@ -1,10 +1,10 @@
 # make-fun-restart-required
 
-[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![make.fun](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hongdou0615-cell/make-fun-restart-required/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hongdou0615-cell/make-fun-restart-required/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-A tiny Python program that writes one line to /output/entry.txt for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty: a single line, at most 199 characters, of painful honesty for the "Restart Required to Install Updates" popup.
+A one-line entry for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty. The program writes a single 189-character line of painful honesty about the update popup — mostly cosmetic changes, terrible timing, and two buttons that both end badly for your unsaved work — to `/output/entry.txt`.
 
 ## Run it
 
@@ -12,6 +12,4 @@ A tiny Python program that writes one line to /output/entry.txt for make.fun's "
 python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
+That creates `/output/` if needed and writes the line, with a trailing newline, to `/output/entry.txt`.
